@@ -1,0 +1,10 @@
+{
+  "targetProcesses": [
+    "VALORANT-Win64-Shipping",
+    "VALORANT"
+  ],
+  "pollIntervalSeconds": 5,
+  "pingTestSeconds": 60,
+  "spikeThresholdMs": 15,
+  "maxLogLines": 50
+}
